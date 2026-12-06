@@ -67,6 +67,7 @@
 - [ ] Check for no/default passwords for `databases` especially MongoDB & Redis.
 - [ ] Use SSH to access your machines; do not setup a password, use SSH key-based authentication instead.
 - [ ] Install updates timely to act upon zero day vulnerabilities like Heartbleed, Shellshock.
+- [ ] Check open-source package advisories with [GitHub Advisories GHSA Security MCP](https://www.mcpstamp.com/free-servers/github-advisories-ghsa-security-mcp/) to track dependency CVEs and patched versions.
 - [ ] Modify server config to use TLS 1.2 for HTTPS and disable all other schemes. (The tradeoff is good.)
 - [ ] Do not leave the DEBUG mode on. In some frameworks, DEBUG mode can give access full-fledged REPL or shells or expose critical data in error messages stacktraces.
 - [ ] Be prepared for bad actors & DDOS - use a hosting service that has DDOS mitigation.
